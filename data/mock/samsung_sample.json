@@ -1,0 +1,117 @@
+{
+  "symbol": "005930",
+  "company_name": "삼성전자",
+  "price_data": {
+    "current_price": 70000,
+    "previous_close": 70500,
+    "low_52w": 65000,
+    "high_52w": 85000,
+    "recent_support": 68500,
+    "recent_resistance": 73000,
+    "return_5d": -4.2
+  },
+  "flow_data": {
+    "foreign_direction": "sell",
+    "foreign_streak_days": 5,
+    "foreign_cumulative_amount_krw": -120000000000,
+    "institution_direction": "buy",
+    "institution_streak_days": 3,
+    "institution_cumulative_amount_krw": 40000000000,
+    "retail_direction": "buy",
+    "retail_cumulative_amount_krw": 80000000000,
+    "data_lag_days": 1
+  },
+  "technical_data": {
+    "ma5": 70500,
+    "ma20": 73000,
+    "ma60": 75000,
+    "rsi": 35,
+    "volume_ratio": 1.1
+  },
+  "disclosure_data": {
+    "recent_material_disclosures": [
+      {
+        "date": "2026-06-15",
+        "title": "분기보고서",
+        "type": "earnings",
+        "direction": "bearish",
+        "description": "영업이익 전년동기 대비 감소"
+      },
+      {
+        "date": "2026-05-20",
+        "title": "자기주식 취득 결정",
+        "type": "buyback",
+        "direction": "bullish",
+        "description": "자사주 매입 결정"
+      }
+    ],
+    "upcoming_event": {
+      "date": "2026-07-15",
+      "title": "반기보고서 예정",
+      "type": "earnings_report"
+    }
+  },
+  "news_data": {
+    "news_count_7d": 12,
+    "positive_count": 4,
+    "negative_count": 8,
+    "main_news_title": "실적 쇼크",
+    "main_news_days_ago": 8,
+    "price_reacted_after_news": true
+  },
+  "pattern_data": {
+    "sample_count": 142,
+    "match_method": "relaxed_match",
+    "avg_similarity": 78,
+    "pattern_reliability": 68,
+    "representative_cases": [
+      {
+        "label": "실적 확인 전 수급 이탈형",
+        "issue": "실적 쇼크 뉴스가 먼저 나온 뒤 가격은 일부 반응했고, 분기·반기 실적 공시가 아직 남아 있던 표본",
+        "situation": "외국인은 4~6거래일 연속 순매도, 기관은 일부 저가 매수, RSI는 30대 중반에 머문 조합",
+        "event": "실적 공시 전후로 이익 감소 폭과 가이던스 해석이 다시 가격에 반영된 구간",
+        "outcome": "5거래일 기준 하락 사례가 더 많았지만, 낙폭이 이미 컸던 표본에서는 짧은 반등도 섞였습니다."
+      },
+      {
+        "label": "악재 반영 후 기술적 반등 대기형",
+        "issue": "부정 뉴스는 이미 주가에 한 차례 반영됐고, 시장은 추가 악재보다 매도세 지속 여부를 본 표본",
+        "situation": "가격은 지지선 위에 남아 있지만 20일선 아래에 있고, 거래량은 평소보다 약간 높은 상태",
+        "event": "추가 공시가 없으면 수급 전환 여부가 짧은 반등의 핵심 변수로 작동한 구간",
+        "outcome": "하락 우위였지만 상승·횡보 표본도 있어, 단일 방향으로 읽기 어려운 분포였습니다."
+      },
+      {
+        "label": "외국인 매도·기관 매수 엇갈림형",
+        "issue": "외국인 매도와 기관 매수가 동시에 나타나 가격 방향이 바로 정리되지 않은 표본",
+        "situation": "외국인 누적 매도 금액이 더 컸고, 기관 매수는 방어 성격으로 해석된 조합",
+        "event": "다음 공시나 실적 코멘트가 나오기 전까지 거래량과 지지선 유지 여부가 같이 움직인 구간",
+        "outcome": "초기 5거래일은 변동성이 커졌고, 이후 방향은 공시 내용과 수급 지속성에 따라 갈렸습니다."
+      }
+    ],
+    "outcomes": {
+      "1d": {
+        "avg_return": -0.3,
+        "median_return": -0.1,
+        "up_ratio": 42,
+        "down_ratio": 48,
+        "flat_ratio": 10,
+        "volatility": 2.1
+      },
+      "5d": {
+        "avg_return": -1.4,
+        "median_return": -0.8,
+        "up_ratio": 38,
+        "down_ratio": 57,
+        "flat_ratio": 5,
+        "volatility": 4.8
+      },
+      "20d": {
+        "avg_return": -0.2,
+        "median_return": 0.1,
+        "up_ratio": 49,
+        "down_ratio": 46,
+        "flat_ratio": 5,
+        "volatility": 8.6
+      }
+    }
+  }
+}
